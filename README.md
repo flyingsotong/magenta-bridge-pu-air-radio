@@ -14,7 +14,8 @@ COM2 active 124.850  standby 124.725
 
 **[Download for Windows](https://github.com/flyingsotong/magenta-bridge-pu-air-radio/releases/latest)** ·
 [Product page](https://magentadebrief.com/magenta-bridge-pu-air-radio/) ·
-[The panel review](https://magentadebrief.com/pu-air-korea-radio-review/)
+[The panel review](https://magentadebrief.com/pu-air-korea-radio-review/) ·
+[Tip jar](https://magentadebrief.com/donate/)
 
 ## Why
 
@@ -191,14 +192,35 @@ Close the app from the tray, delete its folder, then remove the startup entry if
 (`HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, value `Magenta Bridge (PU Air Radio)`) and
 the settings at `%APPDATA%\MagentaBridge\PuAirRadio`.
 
+## Feedback
+
+If something breaks, or you wish it worked another way, tell me. The [feedback form](https://magentadebrief.com/feedback/?app=pu-air-radio) comes straight to my inbox. You can also [open an issue](https://github.com/flyingsotong/magenta-bridge-pu-air-radio/issues) or email [alan@magentadebrief.com](mailto:alan@magentadebrief.com).
+
+## Supporting this
+
+I don’t charge for this client. If it saved you some time at the sim, you can leave a tip at [magentadebrief.com/donate](https://magentadebrief.com/donate/). It’s one-off, there’s no account, and the tool works the same whether you do or not.
+
+## About
+
+I’m Alan Soon. I’m a recreational pilot and I run [Magenta Debrief](https://magentadebrief.com/about/), where I write about learning to fly in Asia-Pacific and the sim gear I test. I build these tools for my own sim and give them away.
+
+Magenta isn’t a flight school or an aircraft shop, and reviews aren’t sponsored. There are more free tools on the [Magenta tools page](https://magentadebrief.com/tools/).
+
 ## License
 
 MIT. Not affiliated with PU AIR KOREA and not endorsed by them. PU Radio is their product; this is
 an independent client written against its observable behaviour. PU CONNECT remains the vendor's
-supported software.
+supported software. Magenta Bridge for PU Air Radio is a Magenta Debrief project.
 
-## Supporting this
+---
 
-It is free and it stays free. If it saved you a fight with the vendor app, there is a tip jar at
-[magentadebrief.com/donate](https://magentadebrief.com/donate/): one-off card payments, no
-subscription, and nothing here is ever gated behind a payment.
+<p align="center">
+  <a href="https://magentadebrief.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/magenta-lockup-dark.png">
+      <img src="docs/magenta-lockup-light.png" alt="Magenta Debrief" width="200">
+    </picture>
+  </a>
+</p>
+
+The Magenta Debrief name and logo are trademarks of Magenta Debrief and are not covered by the project’s license.
